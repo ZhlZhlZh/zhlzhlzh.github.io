@@ -1,0 +1,1424 @@
+[
+  {
+    "year": 2013,
+    "keyword": "Actor-Critic",
+    "paper_count": 1,
+    "total_citations": 568
+  },
+  {
+    "year": 2013,
+    "keyword": "Atari",
+    "paper_count": 1,
+    "total_citations": 13525
+  },
+  {
+    "year": 2013,
+    "keyword": "Deep RL",
+    "paper_count": 1,
+    "total_citations": 13525
+  },
+  {
+    "year": 2013,
+    "keyword": "Human Feedback",
+    "paper_count": 1,
+    "total_citations": 469
+  },
+  {
+    "year": 2013,
+    "keyword": "Model-Based RL",
+    "paper_count": 3,
+    "total_citations": 4562
+  },
+  {
+    "year": 2013,
+    "keyword": "PPO",
+    "paper_count": 1,
+    "total_citations": 444
+  },
+  {
+    "year": 2013,
+    "keyword": "Q-learning",
+    "paper_count": 2,
+    "total_citations": 13873
+  },
+  {
+    "year": 2013,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 18,
+    "total_citations": 25953
+  },
+  {
+    "year": 2013,
+    "keyword": "Robotics",
+    "paper_count": 2,
+    "total_citations": 4691
+  },
+  {
+    "year": 2014,
+    "keyword": "Atari",
+    "paper_count": 1,
+    "total_citations": 373
+  },
+  {
+    "year": 2014,
+    "keyword": "PPO",
+    "paper_count": 1,
+    "total_citations": 376
+  },
+  {
+    "year": 2014,
+    "keyword": "Planning",
+    "paper_count": 1,
+    "total_citations": 373
+  },
+  {
+    "year": 2014,
+    "keyword": "Policy Gradient",
+    "paper_count": 1,
+    "total_citations": 4424
+  },
+  {
+    "year": 2014,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 16,
+    "total_citations": 29262
+  },
+  {
+    "year": 2014,
+    "keyword": "Tree Search",
+    "paper_count": 1,
+    "total_citations": 373
+  },
+  {
+    "year": 2015,
+    "keyword": "Actor-Critic",
+    "paper_count": 2,
+    "total_citations": 15747
+  },
+  {
+    "year": 2015,
+    "keyword": "Atari",
+    "paper_count": 9,
+    "total_citations": 22730
+  },
+  {
+    "year": 2015,
+    "keyword": "Continuous Control",
+    "paper_count": 3,
+    "total_citations": 19726
+  },
+  {
+    "year": 2015,
+    "keyword": "DQN",
+    "paper_count": 7,
+    "total_citations": 17620
+  },
+  {
+    "year": 2015,
+    "keyword": "Deep RL",
+    "paper_count": 15,
+    "total_citations": 77484
+  },
+  {
+    "year": 2015,
+    "keyword": "Language Model RL",
+    "paper_count": 1,
+    "total_citations": 618
+  },
+  {
+    "year": 2015,
+    "keyword": "Model-Based RL",
+    "paper_count": 2,
+    "total_citations": 1439
+  },
+  {
+    "year": 2015,
+    "keyword": "Multi-Agent RL",
+    "paper_count": 1,
+    "total_citations": 338
+  },
+  {
+    "year": 2015,
+    "keyword": "Planning",
+    "paper_count": 2,
+    "total_citations": 15869
+  },
+  {
+    "year": 2015,
+    "keyword": "Policy Gradient",
+    "paper_count": 5,
+    "total_citations": 20704
+  },
+  {
+    "year": 2015,
+    "keyword": "Q-learning",
+    "paper_count": 5,
+    "total_citations": 27200
+  },
+  {
+    "year": 2015,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 52,
+    "total_citations": 112143
+  },
+  {
+    "year": 2015,
+    "keyword": "Robotics",
+    "paper_count": 2,
+    "total_citations": 1074
+  },
+  {
+    "year": 2015,
+    "keyword": "SAC",
+    "paper_count": 1,
+    "total_citations": 11295
+  },
+  {
+    "year": 2015,
+    "keyword": "Transfer Learning",
+    "paper_count": 1,
+    "total_citations": 637
+  },
+  {
+    "year": 2016,
+    "keyword": "Actor-Critic",
+    "paper_count": 9,
+    "total_citations": 17269
+  },
+  {
+    "year": 2016,
+    "keyword": "Alignment",
+    "paper_count": 1,
+    "total_citations": 725
+  },
+  {
+    "year": 2016,
+    "keyword": "Atari",
+    "paper_count": 14,
+    "total_citations": 33517
+  },
+  {
+    "year": 2016,
+    "keyword": "Continuous Control",
+    "paper_count": 6,
+    "total_citations": 5371
+  },
+  {
+    "year": 2016,
+    "keyword": "DDPG",
+    "paper_count": 1,
+    "total_citations": 359
+  },
+  {
+    "year": 2016,
+    "keyword": "DQN",
+    "paper_count": 4,
+    "total_citations": 3460
+  },
+  {
+    "year": 2016,
+    "keyword": "Deep RL",
+    "paper_count": 33,
+    "total_citations": 36116
+  },
+  {
+    "year": 2016,
+    "keyword": "Human Feedback",
+    "paper_count": 1,
+    "total_citations": 850
+  },
+  {
+    "year": 2016,
+    "keyword": "Imitation Learning",
+    "paper_count": 2,
+    "total_citations": 3950
+  },
+  {
+    "year": 2016,
+    "keyword": "LLM Alignment",
+    "paper_count": 1,
+    "total_citations": 449
+  },
+  {
+    "year": 2016,
+    "keyword": "Language Model RL",
+    "paper_count": 2,
+    "total_citations": 6475
+  },
+  {
+    "year": 2016,
+    "keyword": "Model-Based RL",
+    "paper_count": 6,
+    "total_citations": 3544
+  },
+  {
+    "year": 2016,
+    "keyword": "Monte Carlo",
+    "paper_count": 2,
+    "total_citations": 3428
+  },
+  {
+    "year": 2016,
+    "keyword": "Multi-Agent RL",
+    "paper_count": 4,
+    "total_citations": 3526
+  },
+  {
+    "year": 2016,
+    "keyword": "PPO",
+    "paper_count": 3,
+    "total_citations": 2280
+  },
+  {
+    "year": 2016,
+    "keyword": "Planning",
+    "paper_count": 8,
+    "total_citations": 5847
+  },
+  {
+    "year": 2016,
+    "keyword": "Policy Gradient",
+    "paper_count": 10,
+    "total_citations": 10996
+  },
+  {
+    "year": 2016,
+    "keyword": "Q-learning",
+    "paper_count": 6,
+    "total_citations": 4920
+  },
+  {
+    "year": 2016,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 91,
+    "total_citations": 132209
+  },
+  {
+    "year": 2016,
+    "keyword": "Robotics",
+    "paper_count": 1,
+    "total_citations": 919
+  },
+  {
+    "year": 2016,
+    "keyword": "SAC",
+    "paper_count": 2,
+    "total_citations": 2424
+  },
+  {
+    "year": 2016,
+    "keyword": "TRPO",
+    "paper_count": 1,
+    "total_citations": 359
+  },
+  {
+    "year": 2016,
+    "keyword": "Transfer Learning",
+    "paper_count": 1,
+    "total_citations": 438
+  },
+  {
+    "year": 2016,
+    "keyword": "Tree Search",
+    "paper_count": 1,
+    "total_citations": 18609
+  },
+  {
+    "year": 2017,
+    "keyword": "Actor-Critic",
+    "paper_count": 8,
+    "total_citations": 11949
+  },
+  {
+    "year": 2017,
+    "keyword": "Atari",
+    "paper_count": 21,
+    "total_citations": 48140
+  },
+  {
+    "year": 2017,
+    "keyword": "Continuous Control",
+    "paper_count": 5,
+    "total_citations": 3300
+  },
+  {
+    "year": 2017,
+    "keyword": "DDPG",
+    "paper_count": 3,
+    "total_citations": 1721
+  },
+  {
+    "year": 2017,
+    "keyword": "DQN",
+    "paper_count": 16,
+    "total_citations": 17987
+  },
+  {
+    "year": 2017,
+    "keyword": "Deep RL",
+    "paper_count": 61,
+    "total_citations": 57108
+  },
+  {
+    "year": 2017,
+    "keyword": "Game AI",
+    "paper_count": 2,
+    "total_citations": 26647
+  },
+  {
+    "year": 2017,
+    "keyword": "Human Feedback",
+    "paper_count": 1,
+    "total_citations": 4861
+  },
+  {
+    "year": 2017,
+    "keyword": "Imitation Learning",
+    "paper_count": 3,
+    "total_citations": 8258
+  },
+  {
+    "year": 2017,
+    "keyword": "LLM Alignment",
+    "paper_count": 4,
+    "total_citations": 4911
+  },
+  {
+    "year": 2017,
+    "keyword": "Language Model RL",
+    "paper_count": 2,
+    "total_citations": 1721
+  },
+  {
+    "year": 2017,
+    "keyword": "Model-Based RL",
+    "paper_count": 10,
+    "total_citations": 7638
+  },
+  {
+    "year": 2017,
+    "keyword": "Monte Carlo",
+    "paper_count": 1,
+    "total_citations": 677
+  },
+  {
+    "year": 2017,
+    "keyword": "Multi-Agent RL",
+    "paper_count": 14,
+    "total_citations": 17074
+  },
+  {
+    "year": 2017,
+    "keyword": "PPO",
+    "paper_count": 16,
+    "total_citations": 42872
+  },
+  {
+    "year": 2017,
+    "keyword": "Planning",
+    "paper_count": 11,
+    "total_citations": 7793
+  },
+  {
+    "year": 2017,
+    "keyword": "Policy Gradient",
+    "paper_count": 21,
+    "total_citations": 59736
+  },
+  {
+    "year": 2017,
+    "keyword": "Q-learning",
+    "paper_count": 11,
+    "total_citations": 13623
+  },
+  {
+    "year": 2017,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 174,
+    "total_citations": 199975
+  },
+  {
+    "year": 2017,
+    "keyword": "Robotics",
+    "paper_count": 7,
+    "total_citations": 9218
+  },
+  {
+    "year": 2017,
+    "keyword": "TRPO",
+    "paper_count": 4,
+    "total_citations": 30637
+  },
+  {
+    "year": 2017,
+    "keyword": "Transfer Learning",
+    "paper_count": 3,
+    "total_citations": 3341
+  },
+  {
+    "year": 2017,
+    "keyword": "Tree Search",
+    "paper_count": 1,
+    "total_citations": 450
+  },
+  {
+    "year": 2018,
+    "keyword": "Actor-Critic",
+    "paper_count": 11,
+    "total_citations": 24505
+  },
+  {
+    "year": 2018,
+    "keyword": "Alignment",
+    "paper_count": 3,
+    "total_citations": 2208
+  },
+  {
+    "year": 2018,
+    "keyword": "Atari",
+    "paper_count": 13,
+    "total_citations": 9949
+  },
+  {
+    "year": 2018,
+    "keyword": "Continuous Control",
+    "paper_count": 14,
+    "total_citations": 19697
+  },
+  {
+    "year": 2018,
+    "keyword": "DDPG",
+    "paper_count": 4,
+    "total_citations": 3114
+  },
+  {
+    "year": 2018,
+    "keyword": "DQN",
+    "paper_count": 7,
+    "total_citations": 4945
+  },
+  {
+    "year": 2018,
+    "keyword": "Deep RL",
+    "paper_count": 70,
+    "total_citations": 55658
+  },
+  {
+    "year": 2018,
+    "keyword": "Human Feedback",
+    "paper_count": 1,
+    "total_citations": 461
+  },
+  {
+    "year": 2018,
+    "keyword": "Imitation Learning",
+    "paper_count": 8,
+    "total_citations": 3875
+  },
+  {
+    "year": 2018,
+    "keyword": "Language Model RL",
+    "paper_count": 2,
+    "total_citations": 5538
+  },
+  {
+    "year": 2018,
+    "keyword": "Model-Based RL",
+    "paper_count": 10,
+    "total_citations": 6608
+  },
+  {
+    "year": 2018,
+    "keyword": "Multi-Agent RL",
+    "paper_count": 13,
+    "total_citations": 8715
+  },
+  {
+    "year": 2018,
+    "keyword": "PPO",
+    "paper_count": 14,
+    "total_citations": 9929
+  },
+  {
+    "year": 2018,
+    "keyword": "Planning",
+    "paper_count": 8,
+    "total_citations": 4450
+  },
+  {
+    "year": 2018,
+    "keyword": "Policy Gradient",
+    "paper_count": 9,
+    "total_citations": 5298
+  },
+  {
+    "year": 2018,
+    "keyword": "Q-learning",
+    "paper_count": 11,
+    "total_citations": 22710
+  },
+  {
+    "year": 2018,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 188,
+    "total_citations": 166053
+  },
+  {
+    "year": 2018,
+    "keyword": "Robotics",
+    "paper_count": 10,
+    "total_citations": 9739
+  },
+  {
+    "year": 2018,
+    "keyword": "SAC",
+    "paper_count": 5,
+    "total_citations": 6101
+  },
+  {
+    "year": 2018,
+    "keyword": "TRPO",
+    "paper_count": 1,
+    "total_citations": 481
+  },
+  {
+    "year": 2018,
+    "keyword": "Transfer Learning",
+    "paper_count": 3,
+    "total_citations": 1791
+  },
+  {
+    "year": 2018,
+    "keyword": "World Model",
+    "paper_count": 2,
+    "total_citations": 2737
+  },
+  {
+    "year": 2019,
+    "keyword": "Actor-Critic",
+    "paper_count": 6,
+    "total_citations": 3515
+  },
+  {
+    "year": 2019,
+    "keyword": "Atari",
+    "paper_count": 9,
+    "total_citations": 6398
+  },
+  {
+    "year": 2019,
+    "keyword": "Continuous Control",
+    "paper_count": 6,
+    "total_citations": 4282
+  },
+  {
+    "year": 2019,
+    "keyword": "DDPG",
+    "paper_count": 2,
+    "total_citations": 638
+  },
+  {
+    "year": 2019,
+    "keyword": "DQN",
+    "paper_count": 4,
+    "total_citations": 2006
+  },
+  {
+    "year": 2019,
+    "keyword": "Deep RL",
+    "paper_count": 42,
+    "total_citations": 21950
+  },
+  {
+    "year": 2019,
+    "keyword": "Human Feedback",
+    "paper_count": 1,
+    "total_citations": 693
+  },
+  {
+    "year": 2019,
+    "keyword": "Imitation Learning",
+    "paper_count": 5,
+    "total_citations": 2485
+  },
+  {
+    "year": 2019,
+    "keyword": "LLM Alignment",
+    "paper_count": 3,
+    "total_citations": 1965
+  },
+  {
+    "year": 2019,
+    "keyword": "Language Model RL",
+    "paper_count": 2,
+    "total_citations": 2824
+  },
+  {
+    "year": 2019,
+    "keyword": "Model-Based RL",
+    "paper_count": 11,
+    "total_citations": 8377
+  },
+  {
+    "year": 2019,
+    "keyword": "Monte Carlo",
+    "paper_count": 1,
+    "total_citations": 493
+  },
+  {
+    "year": 2019,
+    "keyword": "Multi-Agent RL",
+    "paper_count": 19,
+    "total_citations": 14997
+  },
+  {
+    "year": 2019,
+    "keyword": "Offline RL",
+    "paper_count": 1,
+    "total_citations": 809
+  },
+  {
+    "year": 2019,
+    "keyword": "PPO",
+    "paper_count": 20,
+    "total_citations": 10261
+  },
+  {
+    "year": 2019,
+    "keyword": "Planning",
+    "paper_count": 9,
+    "total_citations": 6545
+  },
+  {
+    "year": 2019,
+    "keyword": "Policy Gradient",
+    "paper_count": 10,
+    "total_citations": 4100
+  },
+  {
+    "year": 2019,
+    "keyword": "Q-learning",
+    "paper_count": 7,
+    "total_citations": 4327
+  },
+  {
+    "year": 2019,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 131,
+    "total_citations": 83200
+  },
+  {
+    "year": 2019,
+    "keyword": "Robotics",
+    "paper_count": 8,
+    "total_citations": 7274
+  },
+  {
+    "year": 2019,
+    "keyword": "SAC",
+    "paper_count": 1,
+    "total_citations": 501
+  },
+  {
+    "year": 2019,
+    "keyword": "TRPO",
+    "paper_count": 1,
+    "total_citations": 377
+  },
+  {
+    "year": 2019,
+    "keyword": "Transfer Learning",
+    "paper_count": 1,
+    "total_citations": 546
+  },
+  {
+    "year": 2019,
+    "keyword": "Transformer",
+    "paper_count": 1,
+    "total_citations": 450
+  },
+  {
+    "year": 2019,
+    "keyword": "World Model",
+    "paper_count": 1,
+    "total_citations": 1785
+  },
+  {
+    "year": 2020,
+    "keyword": "Actor-Critic",
+    "paper_count": 4,
+    "total_citations": 3929
+  },
+  {
+    "year": 2020,
+    "keyword": "Atari",
+    "paper_count": 7,
+    "total_citations": 4515
+  },
+  {
+    "year": 2020,
+    "keyword": "Continuous Control",
+    "paper_count": 4,
+    "total_citations": 4070
+  },
+  {
+    "year": 2020,
+    "keyword": "DDPG",
+    "paper_count": 8,
+    "total_citations": 2626
+  },
+  {
+    "year": 2020,
+    "keyword": "DQN",
+    "paper_count": 5,
+    "total_citations": 1803
+  },
+  {
+    "year": 2020,
+    "keyword": "Deep RL",
+    "paper_count": 48,
+    "total_citations": 25625
+  },
+  {
+    "year": 2020,
+    "keyword": "Game AI",
+    "paper_count": 1,
+    "total_citations": 1692
+  },
+  {
+    "year": 2020,
+    "keyword": "Human Feedback",
+    "paper_count": 1,
+    "total_citations": 2957
+  },
+  {
+    "year": 2020,
+    "keyword": "Imitation Learning",
+    "paper_count": 3,
+    "total_citations": 3822
+  },
+  {
+    "year": 2020,
+    "keyword": "LLM Alignment",
+    "paper_count": 1,
+    "total_citations": 2393
+  },
+  {
+    "year": 2020,
+    "keyword": "Language Model RL",
+    "paper_count": 2,
+    "total_citations": 3798
+  },
+  {
+    "year": 2020,
+    "keyword": "Model-Based RL",
+    "paper_count": 8,
+    "total_citations": 5204
+  },
+  {
+    "year": 2020,
+    "keyword": "Monte Carlo",
+    "paper_count": 1,
+    "total_citations": 297
+  },
+  {
+    "year": 2020,
+    "keyword": "Multi-Agent RL",
+    "paper_count": 10,
+    "total_citations": 4771
+  },
+  {
+    "year": 2020,
+    "keyword": "Offline RL",
+    "paper_count": 6,
+    "total_citations": 6561
+  },
+  {
+    "year": 2020,
+    "keyword": "PPO",
+    "paper_count": 19,
+    "total_citations": 10609
+  },
+  {
+    "year": 2020,
+    "keyword": "Planning",
+    "paper_count": 8,
+    "total_citations": 6343
+  },
+  {
+    "year": 2020,
+    "keyword": "Policy Gradient",
+    "paper_count": 11,
+    "total_citations": 4045
+  },
+  {
+    "year": 2020,
+    "keyword": "Q-learning",
+    "paper_count": 9,
+    "total_citations": 6239
+  },
+  {
+    "year": 2020,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 120,
+    "total_citations": 78338
+  },
+  {
+    "year": 2020,
+    "keyword": "Robotics",
+    "paper_count": 9,
+    "total_citations": 7494
+  },
+  {
+    "year": 2020,
+    "keyword": "SAC",
+    "paper_count": 3,
+    "total_citations": 1765
+  },
+  {
+    "year": 2020,
+    "keyword": "TRPO",
+    "paper_count": 2,
+    "total_citations": 608
+  },
+  {
+    "year": 2020,
+    "keyword": "Transfer Learning",
+    "paper_count": 6,
+    "total_citations": 5141
+  },
+  {
+    "year": 2020,
+    "keyword": "Transformer",
+    "paper_count": 1,
+    "total_citations": 1448
+  },
+  {
+    "year": 2020,
+    "keyword": "World Model",
+    "paper_count": 2,
+    "total_citations": 1621
+  },
+  {
+    "year": 2021,
+    "keyword": "Actor-Critic",
+    "paper_count": 3,
+    "total_citations": 1135
+  },
+  {
+    "year": 2021,
+    "keyword": "Alignment",
+    "paper_count": 1,
+    "total_citations": 1446
+  },
+  {
+    "year": 2021,
+    "keyword": "Atari",
+    "paper_count": 3,
+    "total_citations": 3318
+  },
+  {
+    "year": 2021,
+    "keyword": "Continuous Control",
+    "paper_count": 1,
+    "total_citations": 448
+  },
+  {
+    "year": 2021,
+    "keyword": "DDPG",
+    "paper_count": 2,
+    "total_citations": 767
+  },
+  {
+    "year": 2021,
+    "keyword": "DQN",
+    "paper_count": 1,
+    "total_citations": 318
+  },
+  {
+    "year": 2021,
+    "keyword": "Deep RL",
+    "paper_count": 12,
+    "total_citations": 7129
+  },
+  {
+    "year": 2021,
+    "keyword": "Human Feedback",
+    "paper_count": 1,
+    "total_citations": 372
+  },
+  {
+    "year": 2021,
+    "keyword": "Imitation Learning",
+    "paper_count": 5,
+    "total_citations": 2511
+  },
+  {
+    "year": 2021,
+    "keyword": "LLM Alignment",
+    "paper_count": 1,
+    "total_citations": 315
+  },
+  {
+    "year": 2021,
+    "keyword": "Language Model RL",
+    "paper_count": 1,
+    "total_citations": 2157
+  },
+  {
+    "year": 2021,
+    "keyword": "Model-Based RL",
+    "paper_count": 4,
+    "total_citations": 1456
+  },
+  {
+    "year": 2021,
+    "keyword": "Multi-Agent RL",
+    "paper_count": 8,
+    "total_citations": 5235
+  },
+  {
+    "year": 2021,
+    "keyword": "Offline RL",
+    "paper_count": 8,
+    "total_citations": 6940
+  },
+  {
+    "year": 2021,
+    "keyword": "PPO",
+    "paper_count": 10,
+    "total_citations": 6688
+  },
+  {
+    "year": 2021,
+    "keyword": "Planning",
+    "paper_count": 3,
+    "total_citations": 1811
+  },
+  {
+    "year": 2021,
+    "keyword": "Policy Gradient",
+    "paper_count": 3,
+    "total_citations": 2885
+  },
+  {
+    "year": 2021,
+    "keyword": "Q-learning",
+    "paper_count": 3,
+    "total_citations": 2021
+  },
+  {
+    "year": 2021,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 57,
+    "total_citations": 40308
+  },
+  {
+    "year": 2021,
+    "keyword": "Robotics",
+    "paper_count": 2,
+    "total_citations": 1512
+  },
+  {
+    "year": 2021,
+    "keyword": "SAC",
+    "paper_count": 2,
+    "total_citations": 818
+  },
+  {
+    "year": 2021,
+    "keyword": "TRPO",
+    "paper_count": 1,
+    "total_citations": 359
+  },
+  {
+    "year": 2021,
+    "keyword": "Transfer Learning",
+    "paper_count": 1,
+    "total_citations": 1446
+  },
+  {
+    "year": 2021,
+    "keyword": "Transformer",
+    "paper_count": 3,
+    "total_citations": 3330
+  },
+  {
+    "year": 2022,
+    "keyword": "Alignment",
+    "paper_count": 3,
+    "total_citations": 5326
+  },
+  {
+    "year": 2022,
+    "keyword": "Deep RL",
+    "paper_count": 9,
+    "total_citations": 4427
+  },
+  {
+    "year": 2022,
+    "keyword": "Diffusion Models",
+    "paper_count": 3,
+    "total_citations": 2217
+  },
+  {
+    "year": 2022,
+    "keyword": "Human Feedback",
+    "paper_count": 5,
+    "total_citations": 25447
+  },
+  {
+    "year": 2022,
+    "keyword": "Imitation Learning",
+    "paper_count": 2,
+    "total_citations": 1278
+  },
+  {
+    "year": 2022,
+    "keyword": "LLM Alignment",
+    "paper_count": 1,
+    "total_citations": 6640
+  },
+  {
+    "year": 2022,
+    "keyword": "Language Model RL",
+    "paper_count": 11,
+    "total_citations": 34747
+  },
+  {
+    "year": 2022,
+    "keyword": "Model-Based RL",
+    "paper_count": 2,
+    "total_citations": 1646
+  },
+  {
+    "year": 2022,
+    "keyword": "Multi-Agent RL",
+    "paper_count": 3,
+    "total_citations": 1085
+  },
+  {
+    "year": 2022,
+    "keyword": "Offline RL",
+    "paper_count": 3,
+    "total_citations": 1357
+  },
+  {
+    "year": 2022,
+    "keyword": "PPO",
+    "paper_count": 4,
+    "total_citations": 1734
+  },
+  {
+    "year": 2022,
+    "keyword": "Planning",
+    "paper_count": 5,
+    "total_citations": 2627
+  },
+  {
+    "year": 2022,
+    "keyword": "Q-learning",
+    "paper_count": 1,
+    "total_citations": 568
+  },
+  {
+    "year": 2022,
+    "keyword": "RLHF",
+    "paper_count": 2,
+    "total_citations": 4473
+  },
+  {
+    "year": 2022,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 37,
+    "total_citations": 49621
+  },
+  {
+    "year": 2022,
+    "keyword": "Robotics",
+    "paper_count": 4,
+    "total_citations": 1360
+  },
+  {
+    "year": 2022,
+    "keyword": "Transformer",
+    "paper_count": 1,
+    "total_citations": 304
+  },
+  {
+    "year": 2022,
+    "keyword": "World Model",
+    "paper_count": 2,
+    "total_citations": 896
+  },
+  {
+    "year": 2023,
+    "keyword": "Alignment",
+    "paper_count": 17,
+    "total_citations": 12822
+  },
+  {
+    "year": 2023,
+    "keyword": "Continuous Control",
+    "paper_count": 1,
+    "total_citations": 358
+  },
+  {
+    "year": 2023,
+    "keyword": "Deep RL",
+    "paper_count": 4,
+    "total_citations": 1988
+  },
+  {
+    "year": 2023,
+    "keyword": "Diffusion Models",
+    "paper_count": 5,
+    "total_citations": 2812
+  },
+  {
+    "year": 2023,
+    "keyword": "Game AI",
+    "paper_count": 1,
+    "total_citations": 552
+  },
+  {
+    "year": 2023,
+    "keyword": "Human Feedback",
+    "paper_count": 30,
+    "total_citations": 27267
+  },
+  {
+    "year": 2023,
+    "keyword": "Imitation Learning",
+    "paper_count": 2,
+    "total_citations": 1059
+  },
+  {
+    "year": 2023,
+    "keyword": "LLM Alignment",
+    "paper_count": 25,
+    "total_citations": 20740
+  },
+  {
+    "year": 2023,
+    "keyword": "Language Model RL",
+    "paper_count": 42,
+    "total_citations": 37674
+  },
+  {
+    "year": 2023,
+    "keyword": "Model-Based RL",
+    "paper_count": 1,
+    "total_citations": 358
+  },
+  {
+    "year": 2023,
+    "keyword": "Multi-Agent RL",
+    "paper_count": 1,
+    "total_citations": 552
+  },
+  {
+    "year": 2023,
+    "keyword": "Offline RL",
+    "paper_count": 2,
+    "total_citations": 795
+  },
+  {
+    "year": 2023,
+    "keyword": "PPO",
+    "paper_count": 11,
+    "total_citations": 12881
+  },
+  {
+    "year": 2023,
+    "keyword": "Planning",
+    "paper_count": 3,
+    "total_citations": 5163
+  },
+  {
+    "year": 2023,
+    "keyword": "Policy Gradient",
+    "paper_count": 2,
+    "total_citations": 1125
+  },
+  {
+    "year": 2023,
+    "keyword": "RLHF",
+    "paper_count": 25,
+    "total_citations": 24037
+  },
+  {
+    "year": 2023,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 62,
+    "total_citations": 47361
+  },
+  {
+    "year": 2023,
+    "keyword": "Robotics",
+    "paper_count": 3,
+    "total_citations": 1667
+  },
+  {
+    "year": 2023,
+    "keyword": "Transfer Learning",
+    "paper_count": 3,
+    "total_citations": 1266
+  },
+  {
+    "year": 2023,
+    "keyword": "Transformer",
+    "paper_count": 3,
+    "total_citations": 1143
+  },
+  {
+    "year": 2023,
+    "keyword": "World Model",
+    "paper_count": 2,
+    "total_citations": 1338
+  },
+  {
+    "year": 2024,
+    "keyword": "Alignment",
+    "paper_count": 4,
+    "total_citations": 5558
+  },
+  {
+    "year": 2024,
+    "keyword": "Deep RL",
+    "paper_count": 1,
+    "total_citations": 288
+  },
+  {
+    "year": 2024,
+    "keyword": "Diffusion Models",
+    "paper_count": 1,
+    "total_citations": 305
+  },
+  {
+    "year": 2024,
+    "keyword": "Human Feedback",
+    "paper_count": 4,
+    "total_citations": 2958
+  },
+  {
+    "year": 2024,
+    "keyword": "LLM Alignment",
+    "paper_count": 7,
+    "total_citations": 6660
+  },
+  {
+    "year": 2024,
+    "keyword": "Language Model RL",
+    "paper_count": 11,
+    "total_citations": 9429
+  },
+  {
+    "year": 2024,
+    "keyword": "Model-Based RL",
+    "paper_count": 1,
+    "total_citations": 305
+  },
+  {
+    "year": 2024,
+    "keyword": "PPO",
+    "paper_count": 4,
+    "total_citations": 2578
+  },
+  {
+    "year": 2024,
+    "keyword": "RLHF",
+    "paper_count": 4,
+    "total_citations": 2958
+  },
+  {
+    "year": 2024,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 15,
+    "total_citations": 11571
+  },
+  {
+    "year": 2024,
+    "keyword": "Robotics",
+    "paper_count": 1,
+    "total_citations": 288
+  },
+  {
+    "year": 2024,
+    "keyword": "Tree Search",
+    "paper_count": 1,
+    "total_citations": 416
+  },
+  {
+    "year": 2025,
+    "keyword": "Alignment",
+    "paper_count": 2,
+    "total_citations": 849
+  },
+  {
+    "year": 2025,
+    "keyword": "LLM Alignment",
+    "paper_count": 15,
+    "total_citations": 14992
+  },
+  {
+    "year": 2025,
+    "keyword": "Language Model RL",
+    "paper_count": 16,
+    "total_citations": 12032
+  },
+  {
+    "year": 2025,
+    "keyword": "Model-Based RL",
+    "paper_count": 1,
+    "total_citations": 338
+  },
+  {
+    "year": 2025,
+    "keyword": "Monte Carlo",
+    "paper_count": 1,
+    "total_citations": 837
+  },
+  {
+    "year": 2025,
+    "keyword": "Offline RL",
+    "paper_count": 1,
+    "total_citations": 549
+  },
+  {
+    "year": 2025,
+    "keyword": "PPO",
+    "paper_count": 6,
+    "total_citations": 3639
+  },
+  {
+    "year": 2025,
+    "keyword": "Policy Gradient",
+    "paper_count": 3,
+    "total_citations": 959
+  },
+  {
+    "year": 2025,
+    "keyword": "Reinforcement Learning",
+    "paper_count": 25,
+    "total_citations": 18933
+  },
+  {
+    "year": 2025,
+    "keyword": "SAC",
+    "paper_count": 1,
+    "total_citations": 300
+  },
+  {
+    "year": 2025,
+    "keyword": "Transformer",
+    "paper_count": 1,
+    "total_citations": 551
+  },
+  {
+    "year": 2025,
+    "keyword": "Tree Search",
+    "paper_count": 1,
+    "total_citations": 837
+  }
+]

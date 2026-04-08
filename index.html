@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>强化学习领域热点分析</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>研究热点可视化</h1>
+            <p>通过交互式图表探索强化学习领域中关键技术热点的变迁。</p>
+        </div>
+
+        <!-- 主内容区域 -->
+        <div class="main-content">
+            <div class="content-card">
+                <!-- 刷选控制区域 -->
+                <div class="filter-controls">
+                    <div class="filter-header">
+                        <span class="filter-label">关键词筛选</span>
+                    </div>
+
+                    <!-- 使用说明 -->
+                    <div class="usage-tips">
+                        <span class="tip-icon">提示:</span>
+                        <span class="tip-text">点击上方关键词标签或者搜索可在图表中排除该关键词 | 点击Legend中的关键词可查看单独趋势图 | 悬停图表元素可查看详细信息及论文链接</span>
+                    </div>
+
+                    <!-- 搜索框 -->
+                    <div class="search-box">
+                        <input type="text" id="keyword-search" class="search-input" placeholder="搜索关键词...">
+                        <span class="search-icon">🔎</span>
+                    </div>
+
+                    <!-- 关键词标签区域 -->
+                    <div id="keyword-tags" class="keyword-tags"></div>
+
+                    <div class="filter-actions">
+                        <button id="reset-filter" class="btn-reset">重置</button>
+                        <button id="exclude-common" class="btn-exclude-common">排除通用词</button>
+                        <span id="active-filter-count" class="filter-count"></span>
+                    </div>
+                </div>
+
+                <div id="chart-container"></div>
+            </div>
+        </div>
+
+        <div class="tooltip"></div>
+
+        <!-- 页脚（数据来源标识） -->
+        <div class="footer">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <img src="images/semantic-scholar-logo.png" alt="Semantic Scholar Logo" class="footer-logo">
+                    <span class="footer-text">Data sourced from <a href="https://www.semanticscholar.org/" target="_blank" rel="noopener noreferrer">Semantic Scholar</a></span>
+                </div>
+                <div class="footer-right">
+                    Built by zhl
+                </div>
+            </div>
+        </div>
+
+        <!-- 论文列表面板 -->
+        <div id="paper-panel" class="paper-panel">
+            <div class="paper-panel-header">
+                <h2 id="paper-panel-title">论文列表</h2>
+                <button id="paper-panel-close" class="btn-close">&times;</button>
+            </div>
+            <div id="paper-list" class="paper-list"></div>
+        </div>
+
+        <!-- <div class="documentation">
+            <h2>项目说明</h2>
+            <section>
+                <h3>可视化方案旨在解答什么问题？</h3>
+                <p>本可视化旨在揭示强化学习（RL）领域从
+                    15年至2023年的研究热点演变趋势。用户可以通过交互探索以下问题：
+                    <ul>
+                        <li>哪些关键词（代表研究方向）在特定年份最热门？</li>
+                        <li>一个研究方向的热度（以论文数量和引用量衡量）是如何随时间变化的？</li>
+                        <li>近年来有哪些新兴的研究方向？</li>
+                    </ul>
+                </p>
+            </section>
+            <section>
+                <h3>设计决策的依据</h3>
+                <p>我们选择了“关键词演进气泡图”作为核心可视化形式。其设计灵感来源于经典的NameVoyager，能够直观地将时间维度和热度（气泡大小）结合起来。我们使用D3.js的力导向模拟来优雅地处理气泡重叠问题，并通过时间轴刷选功能赋予用户强大的数据探索能力。替代方案曾考虑过网络图，但气泡图更能聚焦于“热点随时间演变”这一核心问题。</p>
+            </section>
+            <section>
+                <h3>外部资源引用</h3>
+                <p>
+                    <strong>数据源:</strong> 当前版本使用为演示目的创建的模拟数据。最终版本将基于真实的学术论文数据库进行分析。<br>
+                    <strong>技术库:</strong> 本项目主要使用 <a href="https://d3js.org/" target="_blank">D3.js (v7)</a> 进行数据可视化。
+                </p>
+            </section>
+             <section>
+                <h3>开发流程概述</h3>
+                <p>开发过程分为数据处理、前端可视化和文档撰写三个阶段。目前已完成前端可视化框架的搭建和初步交互功能的实现。耗时最多的环节预计是前期的数据清洗与聚合。</p>
+            </section>
+        </div>
+    </div> -->
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
