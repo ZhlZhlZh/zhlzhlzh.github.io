@@ -402,6 +402,11 @@ document.addEventListener('DOMContentLoaded', () => {
                             .style("filter", "drop-shadow(0 2px 4px rgba(0,0,0,0.1))");
                         hideTooltipDelayed();
                     })
+                    .on("click", function(event, d) {
+                        event.stopPropagation();
+                        tooltip.style("visibility", "hidden").style("opacity", 0);
+                        drawLineChart(d.keyword);
+                    })
                     .transition().duration(800).delay((d, i) => i * 10)
                     .attr("y", d => yScale(d.paper_count))
                     .attr("height", d => chartHeight - yScale(d.paper_count));
