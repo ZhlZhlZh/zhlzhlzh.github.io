@@ -2,6 +2,7 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>强化学习领域热点分析</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -49,6 +50,328 @@
 
         <div class="tooltip"></div>
 
+        <!-- 项目说明文档区域 -->
+        <div class="documentation-section">
+            <div class="doc-container">
+                <h1 class="doc-main-title">强化学习领域研究热点演变 - 交互式可视化</h1>
+                <blockquote class="doc-quote">一个基于 D3.js 的交互式可视化工具，探索强化学习（RL）领域从 2013 年至 2025 年的研究热点演变趋势。</blockquote>
+
+                <hr class="doc-hr">
+
+                <!-- 第一部分：解决的问题 -->
+                <section class="doc-section">
+                    <h2 class="doc-title">一、可视化方案旨在解答什么问题？</h2>
+                    <p class="doc-text">本项目旨在揭示<strong>强化学习（RL）领域研究热点的演变趋势</strong>，帮助用户通过交互式探索回答以下核心问题：</p>
+                    
+                    <h3 class="doc-subtitle">核心探索问题</h3>
+                    <ol class="doc-ordered-list">
+                        <li><strong>热点识别</strong>：哪些关键词（代表研究方向）在特定年份最热门？</li>
+                        <li><strong>趋势分析</strong>：一个研究方向的热度（以论文数量和引用量衡量）是如何随时间变化的？</li>
+                        <li><strong>新兴方向发现</strong>：近年来有哪些新兴的研究方向？</li>
+                        <li><strong>文献溯源</strong>：如何快速获取与特定研究方向相关的核心论文？</li>
+                    </ol>
+                </section>
+
+                <hr class="doc-hr">
+
+                <!-- 第二部分：设计决策依据 -->
+                <section class="doc-section">
+                    <h2 class="doc-title">二、设计决策依据</h2>
+                    
+                    <h3 class="doc-subtitle">2.1 可视化编码选择</h3>
+                    
+                    <h4 class="doc-subtitle-2">设计灵感</h4>
+                    <p class="doc-text">核心设计灵感来源于经典的 <strong>NameVoyager</strong> 应用程序——通过动态查询技术展现婴儿名字中的模式规律。本项目采用类似的交互范式，但将其应用于学术研究热点的时间演化分析。</p>
+                    
+                    <h4 class="doc-subtitle-2">视觉编码方案</h4>
+                    <p class="doc-text">采用的基本视觉符号标记为点和线。</p>
+                    
+                    <table class="doc-table">
+                        <thead>
+                            <tr>
+                                <th>视觉通道</th>
+                                <th>选择</th>
+                                <th>依据</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>位置（Position）</strong></td>
+                                <td>X轴（年份）、Y轴（论文数量）</td>
+                                <td>有效性最高的视觉通道，适合展示精确数值比较</td>
+                            </tr>
+                            <tr>
+                                <td><strong>色相（Hue）</strong></td>
+                                <td>8种区分度高的颜色</td>
+                                <td>分类属性有效性第二高的通道，用于区分不同关键词</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h4 class="doc-subtitle-2">图表类型选择</h4>
+                    <ul class="doc-list">
+                        <li><strong>柱状图（并列式）</strong>：用于对比不同关键词在同一时期的热度差异</li>
+                        <li><strong>折线图 + 面积图</strong>：用于展示单个关键词的时间演化趋势</li>
+                    </ul>
+
+                    <h4 class="doc-subtitle-2">替代方案与权衡</h4>
+                    <table class="doc-table">
+                        <thead>
+                            <tr>
+                                <th>方案</th>
+                                <th>优点</th>
+                                <th>缺点</th>
+                                <th>决策</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>气泡图</strong></td>
+                                <td>可同时展示多维度</td>
+                                <td>数据密集时杂乱，难以分辨</td>
+                                <td>❌ 放弃</td>
+                            </tr>
+                            <tr>
+                                <td><strong>树状图</strong></td>
+                                <td>展示层级结构</td>
+                                <td>不适合时间序列数据</td>
+                                <td>❌ 放弃</td>
+                            </tr>
+                            <tr>
+                                <td><strong>柱状图+折线图</strong></td>
+                                <td>清晰、直观、易交互</td>
+                                <td>信息密度相对较低</td>
+                                <td>✅ 采用</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h3 class="doc-subtitle">2.2 交互技术选择</h3>
+                    <table class="doc-table">
+                        <thead>
+                            <tr>
+                                <th>交互类型</th>
+                                <th>实现方式</th>
+                                <th>设计目的</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>动态查询过滤</strong></td>
+                                <td>关键词标签点击排除、搜索框筛选、一键排除通用词</td>
+                                <td>支持用户自定义关注子集</td>
+                            </tr>
+                            <tr>
+                                <td><strong>按需显示细节</strong></td>
+                                <td>悬停显示 Tooltip（论文数、引用量、论文链接）</td>
+                                <td>避免信息过载，按需探索</td>
+                            </tr>
+                            <tr>
+                                <td><strong>视图切换</strong></td>
+                                <td>点击图例切换柱状图/折线图</td>
+                                <td>全局对比 vs. 个体趋势</td>
+                            </tr>
+                            <tr>
+                                <td><strong>侧边面板</strong></td>
+                                <td>点击 "View Papers" 滑出论文列表</td>
+                                <td>上下文保持的文献溯源</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <hr class="doc-hr">
+
+                <!-- 第三部分：使用说明 -->
+                <section class="doc-section">
+                    <h2 class="doc-title">三、项目概览与使用说明</h2>
+                    
+                    <h3 class="doc-subtitle">3.1 主要功能模块</h3>
+                    
+                    <h4 class="doc-subtitle-2">模块一：关键词热度对比柱状图</h4>
+                    <p class="doc-text"><img src="image.png" alt="关键词热度对比柱状图" class="doc-image"></p>
+                    <ul class="doc-list">
+                        <li><strong>功能</strong>：并列展示 top 8 关键词(可筛选)在各年份的论文数量</li>
+                        <li><strong>交互</strong>：
+                            <ul class="doc-nested-list">
+                                <li>悬停柱状图 → 显示详细信息（年份、论文数、引用量、论文链接）</li>
+                                <li>点击图例关键词 → 切换至该关键词的折线图</li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <h4 class="doc-subtitle-2">模块二：关键词趋势折线图</h4>
+                    <p class="doc-text"><img src="image-1.png" alt="关键词趋势折线图" class="doc-image"></p>
+                    <ul class="doc-list">
+                        <li><strong>功能</strong>：展示单个关键词从 2013-2025 年的论文数量变化趋势</li>
+                        <li><strong>交互</strong>：
+                            <ul class="doc-nested-list">
+                                <li>悬停数据点 → 显示该年份详细统计</li>
+                                <li>点击 "← 返回总览" → 回到柱状图视图</li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <h4 class="doc-subtitle-2">模块三：详细信息面板（Tooltip）</h4>
+                    <p class="doc-text"><img src="image-2.png" alt="Tooltip示例" class="doc-image"></p>
+                    <ul class="doc-list">
+                        <li><strong>功能</strong>：鼠标悬停时实时显示数据详情</li>
+                        <li><strong>特性</strong>：边界检测（防止超出屏幕）、延迟隐藏（支持点击链接）</li>
+                    </ul>
+
+                    <h4 class="doc-subtitle-2">模块四：论文列表面板</h4>
+                    <p class="doc-text"><img src="image-3.png" alt="论文列表面板" class="doc-image"></p>
+                    <ul class="doc-list">
+                        <li><strong>功能</strong>：按引用量排序展示与关键词相关的所有论文</li>
+                        <li><strong>交互</strong>：
+                            <ul class="doc-nested-list">
+                                <li>点击 "View Paper" → 跳转至 Semantic Scholar 查看原文</li>
+                                <li>点击 "✕" 关闭面板</li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <h3 class="doc-subtitle">3.2 筛选控制区使用说明</h3>
+                    <table class="doc-table">
+                        <thead>
+                            <tr>
+                                <th>功能</th>
+                                <th>操作方式</th>
+                                <th>效果</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>关键词搜索</strong></td>
+                                <td>在搜索框输入关键词</td>
+                                <td>实时过滤显示匹配的标签</td>
+                            </tr>
+                            <tr>
+                                <td><strong>排除关键词</strong></td>
+                                <td>点击标签上的 "+"</td>
+                                <td>从图表中移除该关键词，重新计算 Top 8</td>
+                            </tr>
+                            <tr>
+                                <td><strong>恢复关键词</strong></td>
+                                <td>点击已排除标签（红色删除线）</td>
+                                <td>重新加入图表显示</td>
+                            </tr>
+                            <tr>
+                                <td><strong>一键排除通用词</strong></td>
+                                <td>点击 "排除通用词" 按钮</td>
+                                <td>自动排除 "Reinforcement Learning"、"Deep RL" 等高频通用词</td>
+                            </tr>
+                            <tr>
+                                <td><strong>重置筛选</strong></td>
+                                <td>点击 "重置" 按钮</td>
+                                <td>恢复所有关键词的显示</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <hr class="doc-hr">
+
+                <!-- 第四部分：外部资源引用 -->
+                <section class="doc-section">
+                    <h2 class="doc-title">四、外部资源引用</h2>
+                    <ul class="doc-list">
+                        <li><strong>来源</strong>：<a href="https://www.semanticscholar.org/" target="_blank" rel="noopener noreferrer">Semantic Scholar</a></li>
+                        <li><strong>API 基础地址</strong>：<code class="inline-code">https://api.semanticscholar.org/graph/v1</code></li>
+                        <li><strong>数据内容</strong>：
+                            <ul class="doc-nested-list">
+                                <li>论文元数据（标题、作者、年份、引用量、URL）</li>
+                                <li>关键词时间序列聚合数据</li>
+                            </ul>
+                        </li>
+                        <li><strong>数据处理</strong>：通过 <code class="inline-code">data/get_papers.py</code> 脚本调用 API 并聚合为可视化所需的 JSON 格式</li>
+                    </ul>
+                </section>
+
+                <hr class="doc-hr">
+
+                <!-- 第五部分：开发流程 -->
+                <section class="doc-section">
+                    <h2 class="doc-title">五、开发流程</h2>
+                    
+                    <h3 class="doc-subtitle">5.1 开发阶段与耗时</h3>
+                    <table class="doc-table">
+                        <thead>
+                            <tr>
+                                <th>阶段</th>
+                                <th>主要内容</th>
+                                <th>耗时</th>
+                                <th>占比</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>思路准备</strong></td>
+                                <td>确定研究问题、选择数据集、参考经典案例</td>
+                                <td>~3 小时</td>
+                                <td>20%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>数据准备与处理</strong></td>
+                                <td>寻找数据源、调用 API、数据清洗与聚合</td>
+                                <td>~5 小时</td>
+                                <td>33.33%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>前端可视化开发</strong></td>
+                                <td>D3.js 图表实现、交互逻辑、UI 美化</td>
+                                <td>~5 小时</td>
+                                <td>33.33%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>文档撰写与部署</strong></td>
+                                <td>编写说明文档、GitHub Pages 部署</td>
+                                <td>~2 小时</td>
+                                <td>0.133%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>总计</strong></td>
+                                <td></td>
+                                <td><strong>~15 小时</strong></td>
+                                <td>100%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h3 class="doc-subtitle">5.2 关键挑战与解决方案</h3>
+                    
+                    <h4 class="doc-subtitle-2">挑战一：数据源选择与 API 调试（耗时最多）</h4>
+                    <ul class="doc-list">
+                        <li><strong>问题</strong>：尝试了 Semantic Scholar 和 OpenAlex 等多个学术数据源,以寻找合适数据源。并解决api调用不成功的问题。</li>
+                        <li><strong>解决</strong>：最终选择 Semantic Scholar，因其提供关键词字段且 API 文档完善</li>
+                        <li><strong>经验</strong>：需要仔细阅读 API 文档，处理分页、限流等问题</li>
+                    </ul>
+
+                    <h4 class="doc-subtitle-2">挑战二：D3.js 细节调试</h4>
+                    <ul class="doc-list">
+                        <li><strong>问题</strong>：AI 辅助可以快速搭建框架，但微调时经常出现布局错乱或交互失效</li>
+                        <li><strong>解决</strong>：深入理解 D3 的数据绑定机制（<code class="inline-code">datum</code> vs <code class="inline-code">data</code>）、选择器作用域、过渡动画的链式调用</li>
+                        <li><strong>经验</strong>：可视化开发需要"理解原理 + 耐心调试"，不能完全依赖 AI</li>
+                    </ul>
+
+                    <h4 class="doc-subtitle-2">挑战三：交互体验优化</h4>
+                    <ul class="doc-list">
+                        <li><strong>问题</strong>：Tooltip 超出屏幕、点击链接时消失</li>
+                        <li><strong>解决</strong>：添加边界检测逻辑、延迟隐藏机制、设置 <code class="inline-code">pointer-events: auto</code></li>
+                    </ul>
+                </section>
+
+                <hr class="doc-hr">
+
+                <!-- 第六部分：在线访问 -->
+                <section class="doc-section">
+                    <h2 class="doc-title">六、在线访问</h2>
+                    <p class="doc-text">本项目已通过 GitHub Pages 部署，可直接访问：</p>
+                    <p class="doc-text"><strong><a href="https://zhlzhlzh.github.io/" target="_blank" rel="noopener noreferrer">在线演示链接</a></strong></p>
+                </section>
+            </div>
+        </div>
+
         <!-- 页脚（数据来源标识） -->
         <div class="footer">
             <div class="footer-content">
@@ -70,37 +393,7 @@
             </div>
             <div id="paper-list" class="paper-list"></div>
         </div>
-
-        <!-- <div class="documentation">
-            <h2>项目说明</h2>
-            <section>
-                <h3>可视化方案旨在解答什么问题？</h3>
-                <p>本可视化旨在揭示强化学习（RL）领域从
-                    15年至2023年的研究热点演变趋势。用户可以通过交互探索以下问题：
-                    <ul>
-                        <li>哪些关键词（代表研究方向）在特定年份最热门？</li>
-                        <li>一个研究方向的热度（以论文数量和引用量衡量）是如何随时间变化的？</li>
-                        <li>近年来有哪些新兴的研究方向？</li>
-                    </ul>
-                </p>
-            </section>
-            <section>
-                <h3>设计决策的依据</h3>
-                <p>我们选择了“关键词演进气泡图”作为核心可视化形式。其设计灵感来源于经典的NameVoyager，能够直观地将时间维度和热度（气泡大小）结合起来。我们使用D3.js的力导向模拟来优雅地处理气泡重叠问题，并通过时间轴刷选功能赋予用户强大的数据探索能力。替代方案曾考虑过网络图，但气泡图更能聚焦于“热点随时间演变”这一核心问题。</p>
-            </section>
-            <section>
-                <h3>外部资源引用</h3>
-                <p>
-                    <strong>数据源:</strong> 当前版本使用为演示目的创建的模拟数据。最终版本将基于真实的学术论文数据库进行分析。<br>
-                    <strong>技术库:</strong> 本项目主要使用 <a href="https://d3js.org/" target="_blank">D3.js (v7)</a> 进行数据可视化。
-                </p>
-            </section>
-             <section>
-                <h3>开发流程概述</h3>
-                <p>开发过程分为数据处理、前端可视化和文档撰写三个阶段。目前已完成前端可视化框架的搭建和初步交互功能的实现。耗时最多的环节预计是前期的数据清洗与聚合。</p>
-            </section>
-        </div>
-    </div> -->
+    </div>
 
     <script src="https://d3js.org/d3.v7.min.js"></script>
     <script src="script.js"></script>

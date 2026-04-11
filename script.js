@@ -640,7 +640,7 @@ document.addEventListener('DOMContentLoaded', () => {
             svg.select(".main-title").append("text")
                 .attr("x", 0).attr("y", -20)
                 .style("font-size", "20px").style("font-weight", "700").style("fill", "#ffffff")
-                .text(`� ${keyword} 趋势分析`);
+                .text(`${keyword} 趋势分析`);
 
             // 图例（简化版）- 优化排版：放在返回按钮下方
             const legendGroup = svg.append("g")
